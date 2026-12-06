@@ -5,6 +5,7 @@ The Bookshelf application is a native Android application designed to manage a p
 
 ## Core Features
 The application includes the following required functionalities:
+
 *   **Add:** Insert new books into the database.
 *   **Display:** View a complete list of all stored books.
 *   **Update:** Modify the details of an existing book.
