@@ -9,6 +9,7 @@ The application includes the following required functionalities:
 *   **Add:** Insert new books into the database.
   
 *   **Display:** View a complete list of all stored books.
+
 *   **Update:** Modify the details of an existing book.
 *   **Delete:** Remove a book from the database. This action is protected by a confirmation `AlertDialog` to prevent accidental data loss.
   
