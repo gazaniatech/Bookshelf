@@ -17,6 +17,7 @@ The application includes the following required functionalities:
 *   **Total Count:** A dynamic display showing the total number of books currently in the library.
 
 ## Input Validation Rules
+
 To maintain data integrity, the application enforces the following rules:
 *   No empty fields are permitted when adding or editing a book.
 *   The publication year must be a number between 1000 and the current calendar year.
