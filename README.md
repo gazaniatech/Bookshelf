@@ -4,6 +4,7 @@
 The Bookshelf application is a native Android application designed to manage a personal library of books. This project was developed to fulfill the specific requirements of the provided task brief, implementing full Create, Read, Update, and Delete (CRUD) operations backed by a local SQLite database. 
 
 ## Core Features
+
 The application includes the following required functionalities:
 
 *   **Add:** Insert new books into the database.
