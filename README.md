@@ -23,6 +23,7 @@ The application includes the following required functionalities:
 
 To maintain data integrity, the application enforces the following rules:
 *   No empty fields are permitted when adding or editing a book.
+
 *   The publication year must be a number between 1000 and the current calendar year.
 
 ## Tech Stack
