@@ -16,6 +16,7 @@ The application includes the following required functionalities:
 *   **Delete:** Remove a book from the database. This action is protected by a confirmation `AlertDialog` to prevent accidental data loss.
   
 *   **Search:** Filter the list of books by title.
+
 *   **Total Count:** A dynamic display showing the total number of books currently in the library.
 
 ## Input Validation Rules
