@@ -30,6 +30,7 @@ To maintain data integrity, the application enforces the following rules:
 *   **Language:** Java
 
 *   **Platform:** Android SDK (Minimum SDK: API 24)
+
 *   **Architecture:** Standard Android Activity lifecycle
 *   **Database:** Room Persistence Library (an abstraction layer over SQLite)
 *   **UI Components:** XML Layouts, RecyclerView, ConstraintLayout, LinearLayout
