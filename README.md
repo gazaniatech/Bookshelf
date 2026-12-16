@@ -22,7 +22,6 @@ To maintain data integrity, the application enforces the following rules:
 
 ## Tech Stack
 
-
 *   **Language:** Java
 *   **Platform:** Android SDK (Minimum SDK: API 24)
 
