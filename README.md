@@ -18,7 +18,6 @@ To maintain data integrity, the application enforces the following rules:
 *   The publication year must be a number between 1000 and the current calendar year.
 
 ## Tech Stack
-
 *   **Language:** Java
 *   **Platform:** Android SDK (Minimum SDK: API 24)
 
