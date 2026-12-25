@@ -38,6 +38,7 @@ To maintain data integrity, the application enforces the following rules:
     *   `available` (Boolean)
 
 ## Installation and Run Instructions
+
 ### Prerequisites
 *   Android Studio (Latest stable version recommended)
 *   Android Emulator or a physical Android device with USB Debugging enabled
