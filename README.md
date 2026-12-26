@@ -45,6 +45,7 @@ To maintain data integrity, the application enforces the following rules:
 ## Installation and Run Instructions
 
 ### Prerequisites
+
 *   Android Studio (Latest stable version recommended)
 *   Android Emulator or a physical Android device with USB Debugging enabled
 *   Java Development Kit (JDK) 17 or higher
