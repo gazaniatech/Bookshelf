@@ -32,6 +32,7 @@ To maintain data integrity, the application enforces the following rules:
 *   **Build System:** Gradle (Kotlin DSL)
 
 ### Database Schema
+
 *   **Database Name:** `library.db`
 *   **Table Name:** `books`
 *   **Columns:**
