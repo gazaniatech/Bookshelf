@@ -54,3 +54,4 @@ To maintain data integrity, the application enforces the following rules:
     git clone https://github.com/your-username/bookshelf-android.git
 
   > ## **Contributors**
+@gaziniatech
