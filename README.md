@@ -53,4 +53,4 @@ To maintain data integrity, the application enforces the following rules:
     ```bash
     git clone https://github.com/your-username/bookshelf-android.git
 
-  > **Contributors**
+  > ## **Contributors**
