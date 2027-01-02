@@ -7,8 +7,7 @@ android {
     
     namespace = "com.example.bookshelf"
     
-    compileSdk {
-        
+    compileSdk {        
         version = release(37)
     }
 
