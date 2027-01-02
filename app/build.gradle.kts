@@ -3,8 +3,7 @@ plugins {
     alias(libs.plugins.androidx.room) // <-- ADDED ROOM PLUGIN
 }
 
-android {
-    
+android {    
     namespace = "com.example.bookshelf"    
     compileSdk {        
         version = release(37)
