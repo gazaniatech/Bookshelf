@@ -5,8 +5,7 @@ plugins {
 
 android {
     
-    namespace = "com.example.bookshelf"
-    
+    namespace = "com.example.bookshelf"    
     compileSdk {        
         version = release(37)
     }
